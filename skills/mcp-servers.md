@@ -26,3 +26,5 @@ Model Context Protocol servers that give AI agents access to health data and cli
 - **[OpenMedicine MCP](https://github.com/RamosFBC/openmedicine)**: Evidence-based clinical reasoning and decision support through structured access to medical knowledge and best practices.
 
 - **[ClinicalTrials.gov MCP Server](https://github.com/cyanheads/clinicaltrialsgov-mcp-server)**: Search and retrieve clinical trial information from ClinicalTrials.gov, helping identify relevant research studies and treatment options.
+
+- **[OpiCalc MCP Server](https://github.com/jjingofarouk/opicalc-mcp)**: Connects agents to structured drug references, interaction lookups, supported clinical calculators and guideline search. The hosted server uses OAuth and an OpiCalc account; operations depend on the API plan. See the [connection guide](https://mcp.opicalc.com/). Use synthetic inputs for evaluation and independently verify clinical outputs.
